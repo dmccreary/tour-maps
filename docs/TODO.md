@@ -26,3 +26,15 @@ built site via `exclude_docs:` in `mkdocs.yml`.
   all (no `title`, `description`, `image`, or `social` keys), unlike its
   sibling sim pages. It is reachable from `nav:` and builds fine on both
   MkDocs and Zensical, but has no social preview card.
+
+## Unfilled scaffold placeholder text
+
+- **`docs/sims/tour-map/index.md`** still has the literal scaffold
+  placeholder `title: A title under 60 characters.` and
+  `description: A description under 110 characters.` — this is a real,
+  built MicroSim (confirmed working live), not a template page, so these
+  should be replaced with real copy. Found via a live visual spot-check:
+  the deployed page's browser tab title reads "A title under 60
+  characters." verbatim.
+- **`docs/sims/tartan-generator/index.md`** has a real `title:` but still
+  has the placeholder `description: A description under 110 characters.`
