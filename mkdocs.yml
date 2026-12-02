@@ -6,6 +6,11 @@ site_url: 'https://dmccreary.github.io/tour-maps/'
 repo_url: 'https://github.com/dmccreary/tour-maps'
 edit_uri: 'blob/main/docs'
 
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+
 nav:
   - Home: index.md
   - MicroSims:
@@ -25,6 +30,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.png
@@ -47,6 +54,8 @@ theme:
 plugins:
   - search
   - social
+hooks:
+  - hooks/mkdocs_serve_warning.py
 markdown_extensions:
   - admonition
   - pymdownx.details
